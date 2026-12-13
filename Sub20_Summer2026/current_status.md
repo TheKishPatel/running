@@ -1,6 +1,26 @@
 # Current Status
 
-*Last updated: 24 Nov 2026 (🛑 Ep 8 stomach bug + ep 9 cold. Cough + phlegm → complete rest. Sub-20 date under review.)*
+*Last updated: 13 Dec 2026 (🔴 Strava sync: 30 Nov run 150 avg, 2+4 Dec classes, 13 Dec 5 km progression 152 avg/max 174. Easy-only continues. Sub-20 date decision owed.)*
+
+## 🔴 SUN 13 DEC — STRAVA SYNC: 2 RUNS + 2 CLASSES SINCE 30 NOV. EASY HR STILL HIGH. SUNDAY RAN AS A PROGRESSION.
+
+| Date | Session | Read |
+|---|---|---|
+| Mon 30 Nov | Run 3.11 km @ 5:46, **150 avg**, max 159, 206 W | 🟡/🔴 +15–18 bpm vs 4 Oct at the same power |
+| Wed 2 Dec | HIIT (Barry's?) 45:33, **139 avg**, max 177 | 🟢 inside <155 |
+| Fri 4 Dec | HIIT (Barry's?) 47:52, **156 avg**, max 180 | ⚠️ highest class HR in the log (prev 144) |
+| Sat 5 – Sat 12 Dec | Nothing recorded | ❓ |
+| **Sun 13 Dec** | **Run 5.01 km @ 5:08, 152 avg, max 174.** Progression to ~4:50, last ~2 km HR 158–174 | 🔴 Prescribed easy, HR <140 |
+
+- **Recovery marker (≤138 at ~6:00) not met on any run since 4 Oct.** No fast running until it is, twice.
+- **13 Dec: back half 240–250 W at 160–174 bpm.** Healthy October: 276 W at 159–169. Fitness well below October.
+- **First 5–10 min HR on both runs unusable** (flat placeholder, then falling while power rose). Wet the strap / wear it 2 min before starting.
+- **Sunday-road condition broken → Sun 20 Dec on trail.**
+- **Barry's credits expired 11 Dec: 2 of 8 used (2 + 4 Dec, if Barry's).** Back to Tuesday legs only.
+- **Sub-20 6 Feb (8 weeks): decision still owed.** Recommendation unchanged: 6 Feb = PB attempt, 6 Mar = sub-20.
+- **❓ OWED:** cough/phlegm cleared — date; 5–12 Dec gap (ill again?); were 2 + 4 Dec Barry's, which body parts; HR source (strap or wrist) on Strava runs; 6 Feb vs 6 Mar; weight.
+
+---
 
 ## 🛑 TUE 24 NOV — TWO MORE ILLNESSES. STOMACH BUG 7–15 NOV, THEN A COLD. STILL COUGH + PHLEGM → COMPLETE REST.
 

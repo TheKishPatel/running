@@ -1,6 +1,27 @@
 # Current Week Plan
 
-*Last updated: 24 Nov 2026 — 🛑 Complete rest (cough + phlegm, episode 9). Return protocol and Barry's credit plan below.*
+*Last updated: 13 Dec 2026 — Easy-only week 14–20 Dec. Sun 20 on trail. Threshold gated on ≤138 at ~6:00 twice.*
+
+## 🔁 MON 14 – SUN 20 DEC — EASY-ONLY. HR CAP IS THE SESSION
+
+**Why easy-only:** no run since 4 Oct has met the recovery marker (≤138 at ~6:00). 30 Nov: 150. 13 Dec: ran to 174.
+**Gate:** 100% symptom-free each morning. Cough/phlegm → rest.
+
+| Day | Session | Target |
+|---|---|---|
+| Mon 14 | 😴 Rest | |
+| **Tue 15** | 💪 **Barry's East London — LEGS. Walking lunges** (unless 2/4 Dec were legs) | **<145 avg**, Z4 <2 min |
+| **Wed 16** | 🏃 **Easy 5 km — trail** | **HR <140.** Pace is output, expect 6:00–6:20. Walk to hold it |
+| **Thu 17** | 🏃 **Easy 5 km — trail. No quality** | **HR <140** |
+| Fri 18 | 😴 Rest | |
+| Sat 19 | 🏃 Optional easy 4 km — only if Wed + Thu both ≤140 avg | HR <140 |
+| **Sun 20** | 🏃 **Easy 7 km — TRAIL** (Sunday-road condition broken 13 Dec) | **HR <145** |
+
+**~17–21 km.** Whole km. **HR strap: wet it and put it on 2 min before starting** — the first 5–10 min of both Strava runs read flat/false.
+
+**Recovery read (Wed/Thu):** ≤138 at ~6:00 twice → threshold returns Thu 24 Dec or the first Thursday after, 3 × 1 km @ 4:20. 139–145 → another easy week. >145 → rest 48 h, GP if it recurs.
+
+---
 
 ## 🛑 WEEK OF MON 23 NOV — COMPLETE REST UNTIL COUGH AND PHLEGM ARE GONE
 
