@@ -72,7 +72,8 @@ Session prescription — data capture:
 - Update every session: `Sub20_Summer2026/training_log.csv`, `Sub20_Summer2026/current_status.md`.
 - Generate weekly: weekly summary in `Sub20_Summer2026/02_training_log/weekly_summaries/`, and `Sub20_Summer2026/current_week_plan.md`.
 - Generate as needed: session analyses in `Sub20_Summer2026/03_session_analyses/`, decision logs in `Sub20_Summer2026/07_decisions/`.
-- Session data is provided inline (pasted into chat), not via a drop folder — process it with `/log-session`.
+- Session data comes from the **Strava connector** by default: pull the activity, its performance summary and streams, and compute km splits from the streams (the connector exposes no km splits; validated against Apple Fitness 13 Dec 2026 to within 3 s/km and 2 bpm). Strava back-fills the HR gap at the start with a flat value: drop it, and take avg HR from the valid samples. Process with `/log-session`.
+- **Apple Fitness screenshots** are needed only for structured/interval workouts (rep segments) and for post-workout HR. Everything else the athlete reports in words: symptoms, surface, how it felt, anything done off the watch.
 
 ## Workflow discipline
 
