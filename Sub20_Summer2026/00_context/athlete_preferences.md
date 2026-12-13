@@ -34,15 +34,18 @@ cannot be chosen.** Attending on a given day means taking whatever that day is.
 
 | Day | Body part |
 |---|---|
-| Mon | ❓ unrecorded |
-| **Tue** | **Legs** (confirmed 22 Sep) — the habitual slot. **Walking lunges on the first 2 sessions after any gap** |
-| Wed | ❓ unrecorded |
-| **Thu** | **Abs & glutes** (confirmed 4 Nov) |
-| Fri | ❓ unrecorded |
-| Sat | ❓ unrecorded |
-| Sun | ❓ unrecorded |
+| Mon | **Arms & Abs** — upper, unrestricted |
+| **Tue** | **Full Body (Lower Focus) = Legs** — the habitual slot. **Walking lunges on the first 2–3 sessions after any gap** |
+| Wed | **Chest, Back & Abs** — upper, unrestricted (athlete confirmed 2 Dec) |
+| **Thu** | **Abs & Ass** (confirmed 4 Nov) |
+| Fri | **Total Body** — part lower body (athlete confirmed 4 Dec) |
+| Sat | **Full Body (Upper Focus)** — mostly upper. Avoid the day before a long run anyway |
+| Sun | ❓ not listed |
 
-**⚠️ THIS TABLE IS THE MISSING INPUT BEHIND EVERY LOWER-BODY GAP DECISION IN THIS CAMPAIGN.**
+*Source: Barry's published weekly split (barrys.com/the-workout), checked 13 Dec 2026; Wed and Fri match the athlete's classes.
+Studios can change it — confirm in the app if a class looks different.*
+
+**✅ Filled in 13 Dec 2026.** (Was the missing input behind every lower-body gap decision.)
 Recorded 15 Sep after a plan prescribed "take a lower-body class Thursday" on the false assumption
 that any day could be lower body. **Until it is filled in, every gap-closing prescription is made
 blind.** Fill it in when reported.
@@ -66,6 +69,10 @@ unaffected — this is a spending decision, not a session-protection one.**
 - **Upper-body days are free and unrestricted** at all times, per `CLAUDE.md`.
 - Location: Barry's East London
 - Shoes: Boom Zone (race), Norda 001 (trail), Cloud 6 (training)
+
+## HR devices
+- **Wahoo TICKR chest strap** — the reference device for runs. All October threshold/easy references (4 Oct 132 @ 6:03) are chest strap.
+- **Whoop strap (optical)** — what Strava synced from 30 Nov. Lags at the start (flat/falling HR for 5–10 min) and under-reads changes in effort. **Runs: wear the chest strap.** Whoop is fine for Barry's.
 
 ## Alcohol
 - 1-2 drinks: OK

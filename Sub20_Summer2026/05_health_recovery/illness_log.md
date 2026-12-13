@@ -7,7 +7,9 @@ Return only when 100% symptom-free. RHR >60 on a training morning → rest.
 
 ---
 
-## 🛑 EPISODE 9 — ~w/c 16 Nov 2026. COLD. OPEN — cough + phlegm still present 24 Nov
+## ✅ EPISODE 9 — ~w/c 16 Nov 2026. COLD. CLOSED w/c 7 Dec (cough + phlegm cleared, athlete 13 Dec)
+
+**⚠️ Trained before it cleared:** run 30 Nov (150 avg), Barry's 2 Dec and 4 Dec (156 avg) all with cough/phlegm present — against the complete-rest rule. ~3.5 weeks of symptoms. First symptom-free session: 13 Dec run.
 
 | | |
 |---|---|
