@@ -17,7 +17,7 @@
 | Sat 19 | 🏃 Optional easy 4 km — only if Wed + Thu both ≤140 avg | HR <140 |
 | **Sun 20** | 🏃 **Easy 7 km — TRAIL** (Sunday-road condition broken 13 Dec) | **HR <145** |
 
-**~17–21 km.** Whole km. **Runs: Wahoo chest strap, not the Whoop.** The Whoop lagged 5–10 min on both Strava runs, and every recovery reference is chest strap. Wet it, on 2 min before starting.
+**~17–21 km.** Whole km. **Wahoo strap: wet the electrodes, on 2 min before starting** — the first 5–10 min of both Strava runs read flat/false (dry contact).
 
 **Recovery read (Wed/Thu):** ≤138 at ~6:00 twice → threshold returns Thu 24 Dec or the first Thursday after, 3 × 1 km @ 4:20. 139–145 → another easy week. >145 → rest 48 h, GP if it recurs.
 

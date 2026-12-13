@@ -18,9 +18,9 @@
 - **Sunday-road condition broken → Sun 20 Dec on trail.**
 - **Barry's credits expired 11 Dec: 2 of 8 used (2 + 4 Dec, if Barry's).** Back to Tuesday legs only.
 - **Sub-20 6 Feb (8 weeks): decision still owed.** Recommendation unchanged: 6 Feb = PB attempt, 6 Mar = sub-20.
-- **Answers 13 Dec:** cough/phlegm cleared only w/c 7 Dec → **30 Nov, 2 Dec, 4 Dec were all done while symptomatic** (rule broken; part of the high HR). 5–12 Dec away for work. 2 Dec = Chest, Back & Abs (upper). 4 Dec = Total Body. **HR = Whoop (optical)** — not comparable with the chest-strap references.
+- **Answers 13 Dec:** cough/phlegm cleared only w/c 7 Dec → **30 Nov, 2 Dec, 4 Dec were all done while symptomatic** (rule broken; part of the high HR). 5–12 Dec away for work. 2 Dec = Chest, Back & Abs (upper). 4 Dec = Total Body. **HR = Wahoo chest strap** (corrected 13 Dec) → comparable with the references; the high HR is real. Early flat HR = dry strap.
 - **Barry's rotation now recorded** (published split): Mon Arms & Abs · Tue Lower · Wed Chest/Back/Abs · Thu Abs & Ass · Fri Total Body · Sat Upper focus.
-- **Runs: wear the Wahoo chest strap.** The recovery marker (≤138 @ ~6:00) is a chest-strap number.
+- **Strap: wet the electrodes, on 2 min before starting** — first 5–10 min unusable on both Strava runs.
 - **Sub-20 date: undecided.** Decide by **Sun 10 Jan** on threshold data. 6 Feb stays in the calendar meanwhile.
 - **❓ OWED:** weight.
 

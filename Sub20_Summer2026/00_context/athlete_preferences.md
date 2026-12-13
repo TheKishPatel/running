@@ -71,8 +71,8 @@ unaffected — this is a spending decision, not a session-protection one.**
 - Shoes: Boom Zone (race), Norda 001 (trail), Cloud 6 (training)
 
 ## HR devices
-- **Wahoo TICKR chest strap** — the reference device for runs. All October threshold/easy references (4 Oct 132 @ 6:03) are chest strap.
-- **Whoop strap (optical)** — what Strava synced from 30 Nov. Lags at the start (flat/falling HR for 5–10 min) and under-reads changes in effort. **Runs: wear the chest strap.** Whoop is fine for Barry's.
+- **Wahoo TICKR chest strap** — used for runs and Barry's (confirmed 13 Dec). All references (4 Oct 132 @ 6:03) are chest strap.
+- **Dry-strap artifact:** flat or falling HR for the first 5–10 min (seen 30 Nov, 13 Dec). Wet the electrodes and put it on 2 min before starting.
 
 ## Alcohol
 - 1-2 drinks: OK
