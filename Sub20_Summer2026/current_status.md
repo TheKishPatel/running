@@ -1,6 +1,94 @@
 # Current Status
 
-*Last updated: 17 Oct 2026 (📕 Block closed — race run still recovering; rebuild plan Mon 19 Oct)*
+*Last updated: 13 Dec 2026 (🔴 Strava sync: 30 Nov run 150 avg, 2+4 Dec classes, 13 Dec 5 km progression 152 avg/max 174. Easy-only continues. Sub-20 date decision owed.)*
+
+## 🔴 SUN 13 DEC — STRAVA SYNC: 2 RUNS + 2 CLASSES SINCE 30 NOV. EASY HR STILL HIGH. SUNDAY RAN AS A PROGRESSION.
+
+| Date | Session | Read |
+|---|---|---|
+| Mon 30 Nov | Run 3.11 km @ 5:46, **150 avg**, max 159, 206 W | 🟡/🔴 +15–18 bpm vs 4 Oct at the same power |
+| Wed 2 Dec | HIIT (Barry's?) 45:33, **139 avg**, max 177 | 🟢 inside <155 |
+| Fri 4 Dec | HIIT (Barry's?) 47:52, **156 avg**, max 180 | ⚠️ highest class HR in the log (prev 144) |
+| Sat 5 – Sat 12 Dec | Nothing recorded | ❓ |
+| **Sun 13 Dec** | **Run 5.01 km @ 5:08, 152 avg, max 174.** Progression to ~4:50, last ~2 km HR 158–174 | 🔴 Prescribed easy, HR <140 |
+
+- **Recovery marker (≤138 at ~6:00) not met on any run since 4 Oct.** No fast running until it is, twice.
+- **13 Dec: back half 240–250 W at 160–174 bpm.** Healthy October: 276 W at 159–169. Fitness well below October.
+- **First 5–10 min HR on both runs unusable** (flat placeholder, then falling while power rose). Wet the strap / wear it 2 min before starting.
+- **Sunday-road condition broken → Sun 20 Dec on trail.**
+- **Barry's credits expired 11 Dec: 2 of 8 used (2 + 4 Dec, if Barry's).** Back to Tuesday legs only.
+- **Sub-20 6 Feb (8 weeks): decision still owed.** Recommendation unchanged: 6 Feb = PB attempt, 6 Mar = sub-20.
+- **Answers 13 Dec:** cough/phlegm cleared only w/c 7 Dec → **30 Nov, 2 Dec, 4 Dec were all done while symptomatic** (rule broken; part of the high HR). 5–12 Dec away for work. 2 Dec = Chest, Back & Abs (upper). 4 Dec = Total Body. **HR = Wahoo chest strap** (corrected 13 Dec) → comparable with the references; the high HR is real. Early flat HR = dry strap.
+- **Barry's rotation now recorded** (published split): Mon Arms & Abs · Tue Lower · Wed Chest/Back/Abs · Thu Abs & Ass · Fri Total Body · Sat Upper focus.
+- **Strap: wet the electrodes, on 2 min before starting** — first 5–10 min unusable on both Strava runs.
+- **Sub-20 date: undecided.** Decide by **Sun 10 Jan** on threshold data. 6 Feb stays in the calendar meanwhile.
+- **❓ OWED:** weight.
+
+---
+
+## 🛑 TUE 24 NOV — TWO MORE ILLNESSES. STOMACH BUG 7–15 NOV, THEN A COLD. STILL COUGH + PHLEGM → COMPLETE REST.
+
+- **Episode 8 (GI):** Sat 7 – ~Sun 15 Nov. Home all week, congee/broth, regressed on normal food 9 Nov. Back to work 16 Nov; gurgling, normal bowel movements, no pain.
+- **Episode 9 (cold):** ~w/c 16 Nov. Fading. **Cough + phlegm still present → complete rest** (either one alone triggers it). Barry's legs today: off.
+- **Last run Fri 6 Nov (145 avg @ 6:01). 18 days off. Since 17 Oct: one run in 38 days.**
+- **Four illnesses in 7 weeks** (6 Oct, ~18 Oct, 7 Nov, ~16 Nov). → GP: cough at 3 weeks, or now to review the frequency.
+- **Return:** no cough, no phlegm, eating normally → easy 3 km, HR <140, then build. Plan: `current_week_plan.md`.
+- **Nutrition:** a week on congee/broth = protein and energy deficit. Back to 122 g protein/day as soon as the gut tolerates it.
+- **6 Feb sub-20 is now low-probability.** Recommended: keep 6 Feb as a PB run, move the sub-20 attempt to Sat 6 Mar 2027. **Athlete to decide.**
+- **Barry's credits (8, expire Fri 11 Dec):** ask Barry's for a medical extension. If none, use 4–5 from the first clear day (schedule in plan).
+- **❓ OWED:** date cough/phlegm fully clear; body weight now (67.5 kg baseline); 6 Feb vs 6 Mar; Barry's extension answer; upper-body day.
+
+---
+
+## 🟡 FRI 6 NOV — FIRST RUN BACK: 4.01 km @ 6:01, 145 AVG. BETTER THAN 13 OCT, NOT RECOVERED YET.
+
+**km 6:21 / 5:49 / 5:52 / 5:57 @ 143 / 145 /145 / 148, ~201 W.** Z2 22:07, Z3 1:00. Post 148 → 108 → 103.
+- **vs 4 Oct (healthy): same pace, same power, +13 bpm.** vs 13 Oct (post-ep 6): same HR, 21 sec/km faster.
+- **Read: 🟡 (139–145).** Easy-only continues. Threshold Thu 19 still needs ≤138 at ~6:00.
+- **Pace ran ahead of HR:** km2–4 at 5:49–5:57 with HR over the cap. Slow down to whatever holds <140, walk if needed.
+- **Good sign: −40 bpm in 1 min post-run** (13 Oct −28).
+- **Thu 5 Barry's skipped (daughter unwell). Credit unused → 8 left; schedule now needs 2 upper-body classes.**
+- **⚠️ Exposure watch: daughter ill again.** Phlegm / throat / cough → complete rest.
+- **Sat 7 rest.**
+- **HR = chest strap → the +13 bpm is real.** Road. Athlete held a 150 cap by mistake; **cap is <140** (145 is the yellow-band edge, not a cap).
+- **Phlegm "mostly gone" = not symptom-free.** Rule → rest until fully gone. ~3 weeks of phlegm tail → **pharmacist/GP this week** (post-nasal drip vs infection).
+- **Sundays on road from now (athlete's choice).** Condition: HR cap holds. Cap missed on road → that run goes to trail.
+- **Sun 8: 5 km road, HR <140 — only if phlegm fully gone on waking.** Otherwise rest.
+
+---
+
+## 🟡 WED 4 NOV — "KIND OF BACK TO DECENT HEALTH". NO EXERCISE SINCE 17 OCT (18 DAYS). BARRY'S THU 5 = FIRST SESSION BACK — IF PHLEGM IS GONE.
+
+- **Go/no-go Thu 5, on waking:** phlegm **completely gone** → go. Any phlegm, throat, cough → rest. "Kind of" isn't the bar.
+- **Thu 5 Barry's = abs & glutes. Cap: 6/10, <140 avg, Z4 <2 min.** Treadmill jog/incline walk, no sprints. **No jumping** (jump squats, jumping lunges → non-jump versions). Stop on chest tightness, dizziness, unusual breathlessness.
+- **First run: Fri 6 easy 4 km trail, HR <140.** Sun 8 easy 5 km. Recovery marker unchanged: ≤138 at ~6:00.
+- **8 Barry's credits, expire Fri 11 Dec.** Schedule: Thu 5, Tue 10, Thu 12, Tue 17, Tue 24, Tue 1, Tue 8 + 1 upper-body class (Mon/Wed/Fri, w/c 16 or 23 Nov). Front-loaded so one illness doesn't strand credits.
+- **Lost:** W1–2 of the 15-week block (illness). Sub-20 6 Feb now 13.5 weeks out; the Christmas buffer is the margin left. Backup 20 Feb more likely to be needed.
+- **❓ OWED:** phlegm on waking Thu; which Barry's day is upper body (Mon/Wed/Fri); Thu class HR.
+
+---
+
+
+## 🔁 SAT 24 OCT — UNWELL AGAIN, NOW "FEELING BETTER". NEW TARGET SET.
+
+**🎯 Sub-20 attempt: Sat 6 Feb 2027, parkrun, 09:00.** Backup Sat 20 Feb. **🏁 Hackney Half: Sun 16 May 2027 (booked).** Both in the calendar.
+Block map + rationale: `07_decisions/decision_log.md` (24 Oct). Illness: `05_health_recovery/illness_log.md`, episode 7.
+
+- **"Feeling better" ≠ cleared.** Return only when 100% symptom-free: no throat, phlegm, cough, fever, aches.
+- **First run back: easy 4 km trail, HR <140.** Week = easy-only, ~15–19 km. Plan: `current_week_plan.md`.
+- **Recovery marker:** easy HR back to ≤138 at ~6:00 (4 Oct: 132 @ 6:03). 13 Oct read 146 @ 6:22.
+- **Barry's legs Tue 27: walking lunges** — last leg class 29 Sep, 4-week gap. Sessions 1–3 back.
+- **No quality until easy HR is back.** Thursday slot stays easy this week.
+- **Ep 7 symptoms: phlegm + runny nose, no cough/fever. Now: slight runny nose. No runs since 17 Oct.**
+- 🛑 **Sun 25 run OFF — not 100% symptom-free.** Run day = first morning nose clear + no phlegm. Then easy 4 km trail, HR <140.
+- 17 Oct chip time no longer owed: 2 miles pushed, last mile as a fun run with the kids. Not a 5K result.
+- **Sun 25: phlegm easing, not gone → complete rest** (phlegm, any severity). Week shifts to the first clear morning.
+- **First clear day = that day's session at easy cap.** Tue → Barry's legs, walking lunges, <140 avg. Any other day → easy 4 km trail, HR <140.
+- **Mon 26: nose clear, phlegm still present → complete rest.** No run, no Barry's — so the Mon/Tue swap doesn't arise today.
+- **Phlegm only, lingering past ~Thu 29 with nothing else → pharmacist/GP** to rule out post-nasal drip / reflux. Rule stays until then.
+- **Tue 27 Barry's: athlete can't attend** (availability, not illness or run protection). Mon swap ruled out — phlegm today.
+- **Tue 27 if clear on waking → easy 4 km trail, HR <140.** Not clear → rest. Next leg class Tue 3 Nov, walking lunges (5-week gap).
+- **❓ OWED:** each morning — phlegm gone?
 
 ---
 
