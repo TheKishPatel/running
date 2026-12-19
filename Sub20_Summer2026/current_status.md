@@ -1,6 +1,22 @@
 # Current Status
 
-*Last updated: 13 Dec 2026 (🔴 Strava sync: 30 Nov run 150 avg, 2+4 Dec classes, 13 Dec 5 km progression 152 avg/max 174. Easy-only continues. Sub-20 date decision owed.)*
+*Last updated: 19 Dec 2026 (Barry's Tue 148 avg / Thu 121 avg. Wed + Fri runs not on Strava. Threshold earliest Thu 31 Dec.)*
+
+## 🟡 SAT 19 DEC — WEEK SO FAR: 2 CLASSES, 0 RUNS
+
+| Day | Session | Read |
+|---|---|---|
+| Tue 15 | Barry's legs 47:04, **148 avg, max 183.** ≥168 bpm ~7.5 min, mostly the last 13 min | ⚠️ Over the 145 first-back cap and Z4 <2 min; inside the 155 rule |
+| Wed 16 | Easy 5 km | ❌ Not on Strava |
+| Thu 17 | Barry's abs & ass 47:38, **121 avg, max 164** | 🟢 |
+| Fri 18 | Easy 5 km | ❌ Not on Strava |
+
+- **No recovery reads this week** → threshold can't return Thu 24 Dec. **Earliest Thu 31 Dec**, if Sun 20 + one midweek run both come in ≤138 @ ~6:00.
+- **Legs class:** first in 11 weeks, and Z4 ~4× the target (22 Sep first-back: 144, Z4 1:14). Next Tue: ease off in the final block.
+- **Sun 20: easy 7 km trail, HR <145** — now the first recovery read.
+- **❓ OWED:** Wed/Fri runs — skipped or not synced? Walking or jumping lunges Tue? Legs after Tue (DOMS)?
+
+---
 
 ## 🔴 SUN 13 DEC — STRAVA SYNC: 2 RUNS + 2 CLASSES SINCE 30 NOV. EASY HR STILL HIGH. SUNDAY RAN AS A PROGRESSION.
 

@@ -10,16 +10,16 @@
 | Day | Session | Target |
 |---|---|---|
 | Mon 14 | 😴 Rest | |
-| **Tue 15** | 💪 **Barry's — LEGS (booked). Walking lunges** — last leg class 29 Sep | **<145 avg**, Z4 <2 min |
-| **Wed 16** | 🏃 **Easy 5 km — trail** | **HR <140.** Pace is output, expect 6:00–6:20. Walk to hold it |
-| **Thu 17** | 💪 **Barry's — ABS & ASS (booked).** Free slot while quality is off. Non-jumping versions of jump squats/lunges | **<150 avg**, majority Z2–3 |
-| **Fri 18** | 🏃 **Easy 5 km — trail** | **HR <140** — second recovery read |
+| **Tue 15** | ⚠️ **148 avg, max 183, ≥168 ~7.5 min.** 💪 **Barry's — LEGS (booked). Walking lunges** — last leg class 29 Sep | **<145 avg**, Z4 <2 min |
+| **Wed 16** | ❌ **Not on Strava** — was: 🏃 **Easy 5 km — trail** | **HR <140.** Pace is output, expect 6:00–6:20. Walk to hold it |
+| **Thu 17** | ✅ **121 avg, max 164.** 💪 **Barry's — ABS & ASS (booked).** Free slot while quality is off. Non-jumping versions of jump squats/lunges | **<150 avg**, majority Z2–3 |
+| **Fri 18** | ❌ **Not on Strava** — was: easy 5 km trail | |
 | Sat 19 | 😴 Rest | Legs fresh for Sunday |
 | **Sun 20** | 🏃 **Easy 7 km — TRAIL** (Sunday-road condition broken 13 Dec) | **HR <145** |
 
 **~17 km + 2 classes.** Whole km. **Wahoo strap: wet the electrodes, on 2 min before starting** — the first 5–10 min of both Strava runs read flat/false (dry contact).
 
-**Recovery read (Wed/Fri):** ≤138 at ~6:00 twice → threshold returns Thu 24 Dec, 3 × 1 km @ 4:20 — **from then Thursday is running, not Barry's.** 139–145 → another easy week. >145 → rest 48 h, GP if it recurs.
+**Recovery read:** Wed/Fri not recorded → Sun 20 is the first read. ≤138 at ~6:00 twice → threshold returns **Thu 31 Dec** at the earliest, 3 × 1 km @ 4:20 — **from then Thursday is running, not Barry's.** 139–145 → another easy week. >145 → rest 48 h, GP if it recurs.
 
 ---
 
