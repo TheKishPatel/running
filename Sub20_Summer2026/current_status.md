@@ -14,7 +14,9 @@
 - **No recovery reads this week** → threshold can't return Thu 24 Dec. **Earliest Thu 31 Dec**, if Sun 20 + one midweek run both come in ≤138 @ ~6:00.
 - **Legs class:** first in 11 weeks, and Z4 ~4× the target (22 Sep first-back: 144, Z4 1:14). Next Tue: ease off in the final block.
 - **Sun 20: easy 7 km trail, HR <145** — now the first recovery read.
-- **❓ OWED:** Wed/Fri runs — skipped or not synced? Walking or jumping lunges Tue? Legs after Tue (DOMS)?
+- **Wed/Fri: not run — read as rest days.** Plans from now label every day **RUN / BARRY'S / REST** in the first column.
+- **Tue: no jumping lunges, squat jumps done. Legs good.** Squat jumps OK while legs stay clean; jumping lunges still walking for 2 more leg classes.
+- **Sun 20: RUN — easy 7 km trail, HR <145.**
 
 ---
 
