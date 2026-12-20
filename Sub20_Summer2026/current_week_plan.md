@@ -1,6 +1,27 @@
 # Current Week Plan
 
-*Last updated: 14 Dec 2026 — Easy-only week 14–20 Dec, built around Barry's Tue + Thu (booked). Sun 20 on trail. Threshold gated on ≤138 at ~6:00 twice.*
+*Last updated: 20 Dec 2026 — Christmas week 21–27 Dec: easy-only, recovery reads Wed 23 + Thu 24. Every day labelled RUN / BARRY'S / REST.*
+
+## 🎄 MON 21 – SUN 27 DEC — EASY-ONLY. TWO RECOVERY READS WED + THU
+
+| Day | Type | Session | Target |
+|---|---|---|---|
+| Mon 21 | 😴 **REST** | | |
+| **Tue 22** | 💪 **BARRY'S** | **Legs. Walking lunges** (leg class 2 of 3 back). Squat jumps OK if legs fresh. **Final block at 7/10** | **<150 avg**, Z4 <3 min |
+| **Wed 23** | 🏃 **RUN** | **Easy 5 km — trail** | **HR <140.** Recovery read 1 |
+| **Thu 24** | 🏃 **RUN** | **Easy 5 km — trail.** No quality yet | **HR <140.** Recovery read 2 |
+| Fri 25 | 😴 **REST** | Christmas | |
+| Sat 26 | 🏃 **RUN (optional)** | Easy 4 km — only if Wed + Thu ≤140 avg | HR <140 |
+| **Sun 27** | 🏃 **RUN** | **Easy long 8 km — trail** | **HR <145** |
+
+**~18–22 km + 1 class.** Whole km. Strap wet, on 2 min before. Cool-down inside the workout; stand 2 min after stopping.
+
+**If Wed and Thu both average ≤138 at ~6:00:** threshold returns **Thu 31 Dec — 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km, structured watch workout.**
+139–145 → another easy week. >145 or any symptom → rest.
+
+**Holiday rules:** Christmas Day rest is planned. Alcohol 4+ drinks = 2–3 days compromised — don't put a recovery read the morning after.
+
+---
 
 ## 🔁 MON 14 – SUN 20 DEC — EASY-ONLY. HR CAP IS THE SESSION
 
