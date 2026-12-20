@@ -9,7 +9,7 @@
 | **Health** | Symptom-free all week (ep 9 closed w/c 7 Dec) |
 
 ## Findings
-1. **Easy HR trending down:** 30 Nov 150 → 6 Nov 145 → 20 Dec 143, distance up to 7 km.
+1. **Easy HR trending down:** 6 Nov 145 (4 km) → 30 Nov 150 (3 km, still symptomatic) → 20 Dec 143 (7 km).
 2. **Durability is the gap:** +8 bpm over the last 4 km at constant pace.
 3. **First leg class in 11 weeks ran hot in the finale** (Z4 ~4× target). Legs fine after.
 4. **Plan clarity:** two runs missed by misreading. Plans now label each day RUN / BARRY'S / REST.
