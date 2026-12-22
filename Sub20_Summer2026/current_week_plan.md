@@ -7,7 +7,7 @@
 | Day | Type | Session | Target |
 |---|---|---|---|
 | Mon 21 | 😴 **REST** | | |
-| **Tue 22** | 🏋️ **HOME STRENGTH** (no Barry's — Christmas week) | **~25 min, no landing:** band clamshells 3 × 15 each side · single-leg glute bridge 3 × 12 each · split squat 3 × 10 each · step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15 | Controlled, ~6/10. Not a run day |
+| **Tue 22** | ✅ 🏋️ **HOME STRENGTH — done (not on watch)** (no Barry's — Christmas week) | **~25 min, no landing:** band clamshells 3 × 15 each side · single-leg glute bridge 3 × 12 each · split squat 3 × 10 each · step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15 | Controlled, ~6/10. Not a run day |
 | **Wed 23** | 🏃 **RUN** | **Easy 5 km — trail** | **HR <140.** Recovery read 1 |
 | **Thu 24** | 🏃 **RUN** | **Easy 5 km — trail.** No quality yet | **HR <140.** Recovery read 2 |
 | Fri 25 | 😴 **REST** | Christmas | |
