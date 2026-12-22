@@ -9,6 +9,7 @@
 - **Trend:** 6 Nov 6:01 @145 (4 km) → 20 Dec 6:01 @143 (7 km). Longer, lower. vs 4 Oct (132) still +11.
 - **Drift +8 bpm km3 → km7 at the same pace.** Aerobic durability is the gap, not speed.
 - **Marker ≤138 @ ~6:00 not met → threshold stays off.** Christmas week easy (plan below). Threshold Thu 31 Dec if Wed 23 + Thu 24 both ≤138.
+- **Tue 22: no Barry's (Christmas week) → ~25 min home strength, no landing.** Legs stimulus kept; Wed/Thu recovery reads unchanged. Leg classes back: still 1 of 3 walking-lunge sessions done.
 - Week 14–20 Dec: 7 km running + 2 Barry's. Summary: `02_training_log/weekly_summaries/rebuild_dec_week_03_summary.md`.
 
 ---

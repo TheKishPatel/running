@@ -7,14 +7,14 @@
 | Day | Type | Session | Target |
 |---|---|---|---|
 | Mon 21 | 😴 **REST** | | |
-| **Tue 22** | 💪 **BARRY'S** | **Legs. Walking lunges** (leg class 2 of 3 back). Squat jumps OK if legs fresh. **Final block at 7/10** | **<150 avg**, Z4 <3 min |
+| **Tue 22** | 🏋️ **HOME STRENGTH** (no Barry's — Christmas week) | **~25 min, no landing:** band clamshells 3 × 15 each side · single-leg glute bridge 3 × 12 each · split squat 3 × 10 each · step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15 | Controlled, ~6/10. Not a run day |
 | **Wed 23** | 🏃 **RUN** | **Easy 5 km — trail** | **HR <140.** Recovery read 1 |
 | **Thu 24** | 🏃 **RUN** | **Easy 5 km — trail.** No quality yet | **HR <140.** Recovery read 2 |
 | Fri 25 | 😴 **REST** | Christmas | |
 | Sat 26 | 🏃 **RUN (optional)** | Easy 4 km — only if Wed + Thu ≤140 avg | HR <140 |
 | **Sun 27** | 🏃 **RUN** | **Easy long 8 km — trail** | **HR <145** |
 
-**~18–22 km + 1 class.** Whole km. Strap wet, on 2 min before. Cool-down inside the workout; stand 2 min after stopping.
+**~18–22 km + 1 home strength session.** Whole km. Strap wet, on 2 min before. Cool-down inside the workout; stand 2 min after stopping.
 
 **If Wed and Thu both average ≤138 at ~6:00:** threshold returns **Thu 31 Dec — 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km, structured watch workout.**
 139–145 → another easy week. >145 or any symptom → rest.
