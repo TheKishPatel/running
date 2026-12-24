@@ -1,6 +1,164 @@
 # Current Week Plan
 
-*Last updated: 17 Oct 2026 — 📕 W5 CLOSED, BLOCK CLOSED. Race run still recovering. Summary: `02_training_log/weekly_summaries/oct_block_week_05_summary.md`. Rebuild plan due Mon 19 Oct.*
+*Last updated: 20 Dec 2026 — Christmas week 21–27 Dec: easy-only, recovery reads Wed 23 + Thu 24. Every day labelled RUN / BARRY'S / REST.*
+
+## 🎄 MON 21 – SUN 27 DEC — EASY-ONLY. TWO RECOVERY READS WED + THU
+
+| Day | Type | Session | Target |
+|---|---|---|---|
+| Mon 21 | 😴 **REST** | | |
+| **Tue 22** | ✅ 🏋️ **HOME STRENGTH — done (not on watch)** (no Barry's — Christmas week) | **~25 min, no landing:** band clamshells 3 × 15 each side · single-leg glute bridge 3 × 12 each · split squat 3 × 10 each · step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15 | Controlled, ~6/10. Not a run day |
+| **Wed 23** | ❌ **MISSED** (family) | was: easy 5 km trail | |
+| **Thu 24** | ✅ 🏃 **RUN — 5.00 km @ 6:15, 138 avg, max 149** | Recovery read 1 of 2 (marginal) | +8 bpm vs 4 Oct at same power |
+| Fri 25 | 😴 **REST** | Christmas | |
+| Sat 26 | 🏃 **RUN (optional)** | Easy 4 km | HR <140 |
+| **Sun 27** | 🏃 **RUN** | **Easy long 8 km — trail. Recovery read 2 = first 5 km** | **HR <140 for km 1–5**, <145 after |
+
+**~18–22 km + 1 home strength session.** Whole km. Strap wet, on 2 min before. Cool-down inside the workout; stand 2 min after stopping.
+
+**If Sun 27 km 1–5 average ≤138 at ~6:00 (read 2):** threshold returns **Thu 31 Dec — 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km, structured watch workout.**
+139–145 → another easy week. >145 or any symptom → rest.
+
+**Holiday rules:** Christmas Day rest is planned. Alcohol 4+ drinks = 2–3 days compromised — don't put a recovery read the morning after.
+
+---
+
+## 🔁 MON 14 – SUN 20 DEC — EASY-ONLY. HR CAP IS THE SESSION
+
+**Why easy-only:** no run since 4 Oct has met the recovery marker (≤138 at ~6:00). 30 Nov: 150. 13 Dec: ran to 174.
+**Gate:** 100% symptom-free each morning. Cough/phlegm → rest.
+
+| Day | Session | Target |
+|---|---|---|
+| Mon 14 | 😴 Rest | |
+| **Tue 15** | ⚠️ **148 avg, max 183, ≥168 ~7.5 min.** 💪 **Barry's — LEGS (booked). Walking lunges** — last leg class 29 Sep | **<145 avg**, Z4 <2 min |
+| **Wed 16** | ❌ **Not on Strava** — was: 🏃 **Easy 5 km — trail** | **HR <140.** Pace is output, expect 6:00–6:20. Walk to hold it |
+| **Thu 17** | ✅ **121 avg, max 164.** 💪 **Barry's — ABS & ASS (booked).** Free slot while quality is off. Non-jumping versions of jump squats/lunges | **<150 avg**, majority Z2–3 |
+| **Fri 18** | ❌ **Not on Strava** — was: easy 5 km trail | |
+| Sat 19 | 😴 Rest | Legs fresh for Sunday |
+| **Sun 20** | 🏃 **Easy 7 km — TRAIL** (Sunday-road condition broken 13 Dec) | **HR <145** |
+
+**~17 km + 2 classes.** Whole km. **Wahoo strap: wet the electrodes, on 2 min before starting** — the first 5–10 min of both Strava runs read flat/false (dry contact).
+
+**Recovery read:** Wed/Fri not recorded → Sun 20 is the first read. ≤138 at ~6:00 twice → threshold returns **Thu 31 Dec** at the earliest, 3 × 1 km @ 4:20 — **from then Thursday is running, not Barry's.** 139–145 → another easy week. >145 → rest 48 h, GP if it recurs.
+
+---
+
+## 🛑 WEEK OF MON 23 NOV — COMPLETE REST UNTIL COUGH AND PHLEGM ARE GONE
+
+**Rule:** cough or phlegm → complete rest. Both still present. No running, no Barry's.
+
+### Return — starts on the first clear morning (no cough, no phlegm, eating normally)
+
+| Day back | Session | Target |
+|---|---|---|
+| **Day 1** | 🏃 **Easy 3 km — road or trail** | **HR <140.** Walk to hold it |
+| Day 2 | 😴 Rest | Check symptoms |
+| **Day 3** | 🏃 Easy 4 km, or Barry's if it's Tue/Thu (below) | HR <140 / class <140 avg |
+| Day 4 | 😴 Rest | |
+| **Day 5** | 🏃 Easy 5 km | HR <140 |
+
+- **Cough comes back, chest tightness, palpitations, unusual breathlessness → stop, rest, GP.**
+- **Recovery marker unchanged:** easy run ≤138 at ~6:00 (4 Oct: 132 @ 6:03; 6 Nov: 145 @ 6:01).
+- **No fast running until that marker is met twice.** Quality returns on a Thursday only.
+
+### 💳 Barry's credits — 8, expire Fri 11 Dec
+
+**First: ask Barry's East London for a medical extension** (two illnesses, documented). If granted, use the original Tuesday-led plan.
+If not, from the first clear day — **no more than 2–3 classes a week, never on consecutive days:**
+
+| Option | Date | Class | Cap |
+|---|---|---|---|
+| A | Tue 1 Dec | Legs — **walking lunges** (10-week gap since 29 Sep) | <140 avg |
+| B | Thu 3 Dec | Abs & glutes — Thursday free while quality is off | <140 avg, no jumping |
+| C | Mon/Wed/Fri, w/c 30 Nov | Upper body | Unrestricted effort, but first week back: <145 avg |
+| D | Tue 8 Dec | Legs — walking lunges | <145 avg |
+| E | Thu 10 Dec | Abs & glutes | <145 avg |
+
+**Realistic: 4–5 of 8.** Don't add classes to save credits. Overloading in week 1 back after two illnesses is the bigger cost.
+
+---
+
+## 🔁 RETURN — Thu 5 Nov – Sun 8 Nov, then Mon 9 – Sun 15 Nov. Sub-20 attempt Sat 6 Feb 2027
+
+**Gate: 100% symptom-free on waking. Any phlegm → rest, and the next session moves to the next clear day.**
+18 days without exercise. Nothing added to catch up.
+
+### This week (rest of)
+
+| Day | Session | Target |
+|---|---|---|
+| **Thu 5** | ❌ **Barry's skipped — daughter unwell** | Credit unused |
+| **Fri 6** | ✅ **Easy 4.01 km @ 6:01, 145 avg, max 153** | 🟡 Over cap every km. Not recovered yet |
+| Sat 7 | 😴 Rest | |
+| **Sun 8** | 🏃 **Easy 5 km — road. Only if phlegm fully gone on waking.** Let pace fall to ~6:20+ | **HR <140 — walk to hold it** |
+
+### Next week (Mon 9 – Sun 15 Nov) — easy-only
+
+| Day | Session | Target |
+|---|---|---|
+| Mon 9 | 😴 Rest | |
+| **Tue 10** | 💪 **Barry's LEGS — walking lunges** (session 1 of 3 back) | <145 avg, Z4 <2 min |
+| Wed 11 | 🏃 Easy 5 km — trail | HR <140 |
+| **Thu 12** | 💪 **Barry's abs & glutes** — no running quality yet, so the slot takes the class | <150 avg, majority Z2–3 |
+| Fri 13 | 😴 Rest | |
+| Sat 14 | 🏃 Easy 4 km — trail | HR <140 |
+| **Sun 15** | 🏃 **Easy long 7 km — road** | HR <145 (long run). Cap missed → next Sunday on trail |
+
+**~16 km running + 2 classes.** Whole km throughout.
+
+### Threshold return
+
+**Thu 19 Nov: 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km — structured watch workout** — only if easy runs Fri 6 – Sun 15
+average ≤138 at ~6:00. From then Thursday is running quality again and Barry's moves off Thursday.
+
+### 💳 Barry's credits — 8, expire Fri 11 Dec
+
+| # | Date | Class | Notes |
+|---|---|---|---|
+| ~~1~~ | ~~Thu 5 Nov~~ | ~~Abs & glutes~~ | Skipped (daughter unwell) — credit unused |
+| 2 | Tue 10 Nov | Legs | Walking lunges (1/3) |
+| 3 | Thu 12 Nov | Abs & glutes | Last Thursday before threshold returns |
+| 4 | Tue 17 Nov | Legs | Walking lunges (2/3) |
+| 5 | **Mon/Wed/Fri, w/c 16 or 23 Nov** | **Upper body** | Unrestricted. Not Sat (before Sun long) |
+| 6 | Tue 24 Nov | Legs | Walking lunges (3/3) |
+| 7 | Tue 1 Dec | Legs | Jumping lunges return if 3 sessions clean |
+| 8 | Tue 8 Dec | Legs | |
+| 1 | **Mon/Wed/Fri, w/c 30 Nov** | **Upper body** | Replaces Thu 5 |
+
+**Illness or a missed Tuesday:** replace with an upper-body class the same or next week (Mon/Wed/Fri). Never Thu once threshold is back, never Sat.
+
+---
+
+## 🔁 RETURN WEEK — Mon 26 Oct – Sun 1 Nov 2026. Block W1 of 15 → sub-20 attempt Sat 6 Feb 2027
+
+**Gate: 100% symptom-free before the first run.** Sun 25: phlegm still present → rest. **If Tue is the first clear day, Barry's legs is the first session (walking lunges, <140 avg); first run Thu, cut to 4 km.** Any throat, phlegm or cough left → rest, and every session shifts one day.
+Nothing is added to make up for lost time. Fitness lost to ~1 week of illness is small; returning early is what has cost
+this campaign (27 Jun and 17 Oct: same post-illness fade, km3 ~4:30).
+
+| Day | Session | Target |
+|---|---|---|
+| Sun 25 | 😴 **Rest — phlegm easing, not gone + runny nose.** Walking fine | Report symptoms on waking |
+| **Mon 26** | 😴 **Rest — phlegm still present** (nose clear). Run moves to first clear morning | **HR <140.** Pace is output, expect ~6:10–6:20 |
+| **Tue 27** | 🏃 **Barry's not possible (availability). If clear on waking: easy 4 km trail — first run back.** Otherwise rest | **HR <140** |
+| Wed 28 | 😴 Rest | |
+| **Thu 29** | 🏃 **Easy 5 km — trail/grass. No quality this week** | **HR <140** |
+| Fri 30 | 😴 Rest | |
+| Sat 31 | 🏃 Optional easy 4 km, trail — **only if Mon + Thu both averaged ≤140.** No parkrun | HR <140 |
+| **Sun 1 Nov** | 🏃 **Easy long 6 km — trail** | **HR <145** |
+
+**~15 km (19 with Sat).** All distances whole km — auto-splits stay clean.
+
+### Reading the easy runs
+
+| Avg HR at ~6:00–6:15 | Read | Next |
+|---|---|---|
+| **≤138** | 🟢 Recovered (4 Oct: 132 @ 6:03) | W2: threshold returns Thu 5 Nov, 3 × 1 km @ 4:20 |
+| **139–145** | 🟡 Plasma volume / illness tail | W2 easy-only again |
+| **>145, or chest tightness / palpitations / unusual breathlessness** | 🔴 Not recovered | Walk home. Rest 48 h. Recurs → GP |
+
+- **HR >140 mid-run → walk until it drops.** Trail is the governor; avoid road where pace creeps.
+- **Barry's:** Tue 27 not attended (availability). Walking lunges Tue 3, 10, 17 Nov; jumping lunges return Tue 24 Nov if all three clean.
 
 ---
 
