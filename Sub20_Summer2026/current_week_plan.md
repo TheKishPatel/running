@@ -8,15 +8,15 @@
 |---|---|---|---|
 | Mon 21 | 😴 **REST** | | |
 | **Tue 22** | ✅ 🏋️ **HOME STRENGTH — done (not on watch)** (no Barry's — Christmas week) | **~25 min, no landing:** band clamshells 3 × 15 each side · single-leg glute bridge 3 × 12 each · split squat 3 × 10 each · step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15 | Controlled, ~6/10. Not a run day |
-| **Wed 23** | 🏃 **RUN** | **Easy 5 km — trail** | **HR <140.** Recovery read 1 |
-| **Thu 24** | 🏃 **RUN** | **Easy 5 km — trail.** No quality yet | **HR <140.** Recovery read 2 |
+| **Wed 23** | ❌ **MISSED** (family) | was: easy 5 km trail | |
+| **Thu 24** | ✅ 🏃 **RUN — 5.00 km @ 6:15, 138 avg, max 149** | Recovery read 1 of 2 (marginal) | +8 bpm vs 4 Oct at same power |
 | Fri 25 | 😴 **REST** | Christmas | |
-| Sat 26 | 🏃 **RUN (optional)** | Easy 4 km — only if Wed + Thu ≤140 avg | HR <140 |
-| **Sun 27** | 🏃 **RUN** | **Easy long 8 km — trail** | **HR <145** |
+| Sat 26 | 🏃 **RUN (optional)** | Easy 4 km | HR <140 |
+| **Sun 27** | 🏃 **RUN** | **Easy long 8 km — trail. Recovery read 2 = first 5 km** | **HR <140 for km 1–5**, <145 after |
 
 **~18–22 km + 1 home strength session.** Whole km. Strap wet, on 2 min before. Cool-down inside the workout; stand 2 min after stopping.
 
-**If Wed and Thu both average ≤138 at ~6:00:** threshold returns **Thu 31 Dec — 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km, structured watch workout.**
+**If Sun 27 km 1–5 average ≤138 at ~6:00 (read 2):** threshold returns **Thu 31 Dec — 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km, structured watch workout.**
 139–145 → another easy week. >145 or any symptom → rest.
 
 **Holiday rules:** Christmas Day rest is planned. Alcohol 4+ drinks = 2–3 days compromised — don't put a recovery read the morning after.

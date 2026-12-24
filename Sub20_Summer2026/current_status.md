@@ -1,6 +1,17 @@
 # Current Status
 
-*Last updated: 20 Dec 2026 (🟡 Sun 7 km trail 6:01 @143 — best since return, marker not met. Christmas week plan written.)*
+*Last updated: 24 Dec 2026 (🟢/🟡 Thu 24 easy 5 km 138 avg — recovery read 1 of 2, marginal. Threshold Thu 31 Dec if Sun 27 confirms.)*
+
+## 🟢/🟡 THU 24 DEC — EASY 5 km @ 6:15, 138 AVG. FIRST RUN UNDER THE CAP. READ 1 OF 2.
+
+**km 6:55* / 6:13 / 6:07 / 6:01 / 6:18 @ ~133 / 137 / 139 / 139 / 140, ~197–201 W.** Max 149. *km1 includes an ~18 s stop.
+- **By power: ~199 W @ 139 vs 4 Oct 201 W @ 129–132 → +8 bpm.** Trend: 30 Nov +15–18 → 6 Nov +13 → 20 Dec +11 → 24 Dec +8.
+- **Drift +3 bpm km2 → km5** (20 Dec: +8). Endurance improving.
+- **Marker:** avg 138 met; at 6:01–6:07 it reads 139 → counted as read 1, marginal.
+- **Wed 23 missed (family).**
+- **Threshold Thu 31 Dec if Sun 27 confirms:** first 5 km at ~6:00 averaging ≤138 (strap HR). Otherwise another easy week.
+
+---
 
 ## 🟡 SUN 20 DEC — 7.01 km TRAIL @ 6:01, 143 AVG. BEST EASY RUN SINCE RETURN. MARKER NOT YET MET.
 
