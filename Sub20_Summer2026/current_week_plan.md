@@ -11,7 +11,7 @@
 | **Wed 23** | ❌ **MISSED** (family) | was: easy 5 km trail | |
 | **Thu 24** | ✅ 🏃 **RUN — 5.00 km @ 6:15, 138 avg, max 149** | Recovery read 1 of 2 (marginal) | +8 bpm vs 4 Oct at same power |
 | Fri 25 | 😴 **REST** | Christmas | |
-| **Sat 26** | 🏃 **RUN** | **Easy long 8 km — trail (moved from Sun). Recovery read 2 = first 5 km** | **HR <140 for km 1–5**, <145 after |
+| **Sat 26** | 🏃 **RUN** | **Easy long 8 km — road or trail (moved from Sun). Recovery read 2 = first 5 km** | **HR <140 for km 1–5**, <145 after |
 | Sun 27 | 😴 **REST** | Long run moved to Sat (athlete busy) | |
 
 **~18–22 km + 1 home strength session.** Whole km. Strap wet, on 2 min before. Cool-down inside the workout; stand 2 min after stopping.
