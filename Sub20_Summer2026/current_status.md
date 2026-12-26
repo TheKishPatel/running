@@ -9,7 +9,7 @@
 - **Drift +3 bpm km2 → km5** (20 Dec: +8). Endurance improving.
 - **Marker:** avg 138 met; at 6:01–6:07 it reads 139 → counted as read 1, marginal.
 - **Wed 23 missed (family).**
-- **Threshold Thu 31 Dec if Sun 27 confirms:** first 5 km at ~6:00 averaging ≤138 (strap HR). Otherwise another easy week.
+- **Long run moved Sun 27 → Sat 26 (athlete busy Sun).** **Threshold Thu 31 Dec if Sat 26 confirms:** first 5 km at ~6:00 averaging ≤138 (strap HR). Otherwise another easy week.
 
 ---
 
