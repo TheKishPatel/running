@@ -1,6 +1,17 @@
 # Current Status
 
-*Last updated: 24 Dec 2026 (🟢/🟡 Thu 24 easy 5 km 138 avg — recovery read 1 of 2, marginal. Threshold Thu 31 Dec if Sun 27 confirms.)*
+*Last updated: 27 Dec 2026 (🟢 Recovery marker MET — 2 reads passed. Threshold returns Thu 31 Dec.)*
+
+## 🟢 SUN 27 DEC — 8.02 km @ 6:03, 138 AVG. RECOVERY READ 2 PASSED. THRESHOLD BACK THU 31 DEC.
+
+**km 6:28 / 6:33 / 6:11 / 5:53 / 6:02 / 5:46 / 5:43 / 5:57 @ n/a / ~128* / 131 / 135 / 139 / 143 / 142 / 145.** Max 153. *HR back-filled flat for first 1.33 km — dropped.
+- **Km 1–5: 6:13 avg, valid HR 133.** At ~6:00 (km 4–5) HR 135–139. Passes ≤138.
+- **By power: ~201 W @ ~137 vs 4 Oct 201 W @ 129–132 → +6 bpm.** Trend: +15–18 → +13 → +11 → +8 → +6.
+- **Km 6–8: 144 avg, under the 145 cap — but 5:43–5:46 is 14–17 s/km faster than easy target.** HR peaked 150–152. Flag: back-half pace creep.
+- **Marker MET** (24 Dec marginal, 27 Dec clear). **Threshold Thu 31 Dec: 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km — structured watch workout.**
+- Ran Sun 27, not Sat 26 as moved.
+
+---
 
 ## 🟢/🟡 THU 24 DEC — EASY 5 km @ 6:15, 138 AVG. FIRST RUN UNDER THE CAP. READ 1 OF 2.
 

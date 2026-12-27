@@ -11,12 +11,12 @@
 | **Wed 23** | ❌ **MISSED** (family) | was: easy 5 km trail | |
 | **Thu 24** | ✅ 🏃 **RUN — 5.00 km @ 6:15, 138 avg, max 149** | Recovery read 1 of 2 (marginal) | +8 bpm vs 4 Oct at same power |
 | Fri 25 | 😴 **REST** | Christmas | |
-| **Sat 26** | 🏃 **RUN** | **Easy long 8 km — road or trail (moved from Sun). Recovery read 2 = first 5 km** | **HR <140 for km 1–5**, <145 after |
-| Sun 27 | 😴 **REST** | Long run moved to Sat (athlete busy) | |
+| Sat 26 | 😴 **REST** (long run ran Sun instead) | | |
+| **Sun 27** | ✅ 🏃 **RUN — 8.02 km @ 6:03, 138 avg, max 153** | Recovery read 2 PASSED (km 1–5 valid HR 133) | Km 6–8 pace crept to 5:43–5:46 |
 
 **~18–22 km + 1 home strength session.** Whole km. Strap wet, on 2 min before. Cool-down inside the workout; stand 2 min after stopping.
 
-**If Sat 26 km 1–5 average ≤138 at ~6:00 (read 2):** threshold returns **Thu 31 Dec — 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km, structured watch workout.**
+**✅ Read 2 passed (Sun 27):** threshold returns **Thu 31 Dec — 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km, structured watch workout.**
 139–145 → another easy week. >145 or any symptom → rest.
 
 **Holiday rules:** Christmas Day rest is planned. Alcohol 4+ drinks = 2–3 days compromised — don't put a recovery read the morning after.
