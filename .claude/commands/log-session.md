@@ -6,8 +6,10 @@ argument-hint: [session notes / splits / HR]
 Analyze a completed training session for the Sub-20 5K campaign.
 
 Session input: $ARGUMENTS
-Session data is provided inline — splits, HR, and notes pasted into the conversation
-(or describe the watch screenshot). If no input is given, ask for the session data.
+Session data: pull it from the **Strava connector** (list_activities → get_activity_performance →
+get_activity_streams for time/distance/heart_rate/watts/cadence; compute km splits from the streams).
+Drop the flat back-filled HR at the start. Use Apple Fitness screenshots when the athlete sends them
+(interval segments, post-workout HR). Ask only for what Strava can't hold: symptoms, surface, feel.
 
 Steps:
 1. Read `Sub20_Summer2026/current_week_plan.md` for the prescribed target (pace, HR, session type).

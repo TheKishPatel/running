@@ -94,3 +94,9 @@ occasions.** Screenshots have failed to upload more than once.
 
 - **Thu 6 Aug 2026 threshold** — prescribed with a 1.5 km warm-up. Corrected to 2 km before
   the session. Any data captured under the original prescription is degraded by one split.
+
+## Post-workout HR and cool-downs (added 13 Dec 2026)
+
+- **Cool-down goes inside the recorded workout**, as whole kilometres (1 km, not "a few hundred metres").
+- **After stopping the watch: stand or walk for 2 min.** Apple's post-workout HR is only a recovery read if you stop moving.
+  13 Dec: an unrecorded jog after stopping turned 167 → 161 → 132 into a false "slow recovery".

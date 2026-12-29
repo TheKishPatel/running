@@ -4,6 +4,80 @@ Material coaching and planning decisions, with the evidence behind them. Newest 
 
 ---
 
+## 2026-11-24 — Sub-20 on 6 Feb now low-probability. Recommend moving the attempt to Sat 6 Mar 2027 (pending athlete)
+
+**Situation.** Since 17 Oct: illness episodes 7, 8 (stomach bug), 9 (cold, ongoing). One run in 38 days. Return ~end Nov at best.
+
+**Evidence.** Sub-20 needs 4:00/km; best threshold 4:17.7 (Sep/Oct, healthy and trained). Starting again from ~5 weeks
+detrained, 6 Feb leaves ~9 weeks, the Christmas fortnight included. The October block had 5 weeks and ended 4:23 avg over 3 km
+when ill. Planned 15-week build → ~9.
+
+**Recommendation.**
+- **Sat 6 Feb:** keep, as a **PB attempt (sub-20:59)** and the fitness check before the half block.
+- **Sat 6 Mar 2027:** sub-20 attempt (parkrun). Hackney Half block starts Mon 15 Feb anyway; its first 3 weeks are
+  threshold + base, which is the same work a 5K needs. 6 Mar is 10 weeks out from 16 May, early enough not to disturb it.
+- **Not decided** — the athlete chooses. Calendar not changed yet.
+
+**Barry's credits.** 8 expire 11 Dec; ~2 weeks of possible use. Ask for a medical extension; otherwise 4–5 classes, capped.
+
+---
+
+## 2026-11-04 — Barry's credits (8, expire 11 Dec) scheduled; return starts Thu 5 with abs & glutes; block W1–2 lost
+
+**Situation.** Episode 7 ran ~18 Oct – ~4 Nov; no exercise since 17 Oct. Athlete "kind of back to decent health" and
+wants Barry's Thu 5 (abs & glutes) at 6/10. 8 credits expire Fri 11 Dec — 5 Tuesdays left.
+
+**Decision.** Thu 5 Barry's as the first session back, **gated on phlegm completely gone**, capped <140 avg, no jumping.
+Credits: Thu 5, Tue 10, Thu 12, Tue 17, Tue 24, Tue 1, Tue 8 + one upper-body class in w/c 16 or 23 Nov.
+
+**Rationale.**
+1. **Thursday is free until threshold returns.** No quality before easy HR ≤138, so Thu 5 and 12 can take the class
+   without breaking the fixed week. Abs & glutes = glute medius = the running-relevant class.
+2. **Front-loaded.** Illness averages ~6 days per episode here; a credit planned for the last week is the first one lost.
+   Two Thursdays early + one spare upper-body class leaves room to absorb a missed Tuesday.
+3. **Upper body, not Saturday lower body**, for the extra: unrestricted per CLAUDE.md, no cost to the Sunday long run.
+4. **Barry's first, run second** (Fri 6): a 6/10 class with a hard HR cap is a controlled first exposure; the run the
+   next day is still the recovery read (≤138 at ~6:00).
+
+**Block impact.** W1–2 (26 Oct – 8 Nov) lost to illness. Threshold returns Thu 19 Nov at the earliest (was 5 Nov). 6 Feb
+holds — 11 training weeks from 9 Nov with the Christmas fortnight as the only margin left. Gate Thu 21 Jan unchanged; 20 Feb backup.
+
+---
+
+## 2026-10-24 — New target: sub-20 at parkrun Sat 6 Feb 2027. Hackney Half Sun 16 May 2027 follows
+
+**Situation.** October block closed 17 Oct without sub-20 (race run post-illness, km1–3 4:23 avg @ 179). Unwell again
+the week after (episode 7), "feeling better" 24 Oct. No 5K race booked; athlete wants a goal date anyway. Hackney Half
+booked, Sun 16 May 2027.
+
+**Decision.** Solo sub-20 attempt at **parkrun, Sat 6 Feb 2027, 09:00** — official timing, no entry needed. **Backup Sat 20 Feb**
+if illness costs >7 days in January. Then a 13-week half block, Mon 15 Feb → 16 May.
+
+**Rationale.**
+1. **Fitness gap is ~18 sec/km.** Sub-20 = 4:00/km. Best signal: threshold 4:17.7 @ 276 W (twice, Sep/Oct). PB 20:59 (4:12).
+   That gap needs a full block, not a sharpener — 15 weeks from Mon 26 Oct.
+2. **Illness is the limiter, not training.** 7 episodes in ~7 months, ~6 days each, peak season ahead, toddler at home.
+   Expect 2 more before February. 15 weeks with a 2-week Christmas buffer absorbs them; a December date would not.
+3. **Two post-illness race fades (27 Jun, 17 Oct, same 4:11–4:12 → 4:30 shape).** Rule from now: no attempt within
+   14 days of illness symptoms → that is what the 20 Feb backup is for.
+4. **Saturday fits the fixed week.** Thu = light sharpener, Sat = attempt, Sun = easy. Tue Barry's legs unchanged.
+5. **5K first feeds the half.** Raised threshold carries into HM pace; the half block starts 13 weeks out, a standard length.
+
+**Block map (15 weeks, Mon 26 Oct – Sat 6 Feb).**
+
+| Weeks | Dates | Phase | Thursday | Volume |
+|---|---|---|---|---|
+| W1–2 | 26 Oct – 8 Nov | Return. Easy-only until easy HR ≤138 at ~6:00 | Easy (W2 threshold if gate met) | 15 → 20 km |
+| W3–8 | 9 Nov – 20 Dec | Base + threshold | 1 km reps from 4:20 → 4:10 | 22 → 30 km |
+| W9–10 | 21 Dec – 3 Jan | Christmas: maintenance + illness buffer | One short threshold | ~20–25 km |
+| W11–14 | 4 – 31 Jan | Race-specific | 1 km reps 4:05 → 4:00; **Gate Thu 21 Jan: 3 × 1 km @ 4:00** | ~28–32 km |
+| W15 | 1 – 6 Feb | Taper | Thu 4 Feb: 2 × 1 km @ 4:00 | ~15 km + attempt |
+
+**Gate 21 Jan sets the pacing:** 3 × 1 km @ ≤4:00 with HR ≤180 → go at 4:00 even. Slower → attempt becomes a PB run at the
+pace Gate data supports, and 20 Feb is the sub-20 date. Barry's legs every Tuesday throughout; walking lunges 27 Oct – 10 Nov.
+
+---
+
 ## 2026-09-22 (later) — Race booked Sat 17 Oct: block extends to 5 weeks; Tuesday confirmed legs
 
 **Race.** Booked for **Saturday 17 October** — six days after the old W4 end date (11 Oct).
