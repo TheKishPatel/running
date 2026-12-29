@@ -1,6 +1,6 @@
 # Current Week Plan
 
-*Last updated: 29 Dec 2026 — Week 28 Dec – 3 Jan: threshold returns Thu 31 Dec. No Barry's (working from home over the break) → home strength Tue.*
+*Last updated: 29 Dec 2026 — Week 28 Dec – 3 Jan: threshold returns Thu 31 Dec. No Barry's (working from home over the break) → home strength, moved Tue 29 → Fri 1 Jan (no time Tue).*
 
 ## 🎯 MON 28 DEC – SUN 3 JAN — THRESHOLD RETURNS THU. NO BARRY'S
 
@@ -9,10 +9,10 @@
 | Day | Type | Session | Target |
 |---|---|---|---|
 | Mon 28 | 😴 **REST** | | |
-| **Tue 29** | 🏋️ **HOME STRENGTH** (replaces Barry's legs) | ~25 min, no landing — spec below | ~6/10 |
+| Tue 29 | ❌ **MISSED** (no time) | was: home strength → moved to Fri 1 Jan | |
 | **Wed 30** | 🏃 **RUN — easy 4 km** | Road or trail | **HR <140.** 6:00–6:15/km, no km faster than 5:55 |
 | **Thu 31** | 🎯 **RUN — THRESHOLD.** 2 km / 3 × 1 km / 1 km, 90 s jog | **Structured watch workout.** Morning, before New Year's Eve | **4:20/km (band 4:17–4:23). HR 165–176** |
-| Fri 1 Jan | 😴 **REST** | | |
+| **Fri 1 Jan** | 🏋️ **HOME STRENGTH** (replaces Barry's legs; moved from Tue) | ~25 min, no landing — spec below | ~6/10. Not a run day |
 | Sat 2 Jan | 😴 **REST** | | |
 | **Sun 3 Jan** | 🏃 **RUN — easy long 8 km** | Road | **HR <140 km 1–5, <145 km 6–8.** 6:00–6:10/km, no km faster than 5:55 |
 
@@ -20,11 +20,12 @@
 it also gives a like-for-like against 27 Dec (6:03 @ 138).
 **No extra run in the free Barry's slot:** +5.6 km and the first threshold since 1 Oct are already two increases.
 
-### 🏋️ Tue 29 — home strength
+### 🏋️ Fri 1 Jan — home strength (moved from Tue 29)
 
 Same as 22 Dec: band clamshells 3 × 15 each side · single-leg glute bridge 3 × 12 each · split squat 3 × 10 each ·
 step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15.
-- Can't do it today → Wed, after the run. **Not Thu.**
+- **Fri, not Wed:** lunges and split squats the day before the first threshold since 1 Oct would blur the read. Fri leaves 48 h before Sunday's easy run.
+- Can't do Fri → Sat 2 Jan. Don't drop it: no leg strength since 22 Dec, no leg class since 15 Dec.
 - Record it on the watch (Traditional Strength), strap on. 22 Dec has no data.
 
 ### 🎯 Thu 31 — build it Wed night (Workout → Running → Custom)
@@ -58,7 +59,7 @@ step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15.
 
 ### 🍽️ Fuel and New Year
 
-- **Protein 122 g/day.** Carbs 338–405 g Tue, Wed, Thu, Sun; 270–338 g Mon, Fri, Sat.
+- **Protein 122 g/day.** Carbs 338–405 g Wed, Thu, Fri, Sun; 270–338 g Mon, Tue, Sat.
 - **Alcohol max 2 drinks.** 4+ on Thu night compromises 2–3 days, which includes Sunday: then Sun = 5 km, HR <140.
 
 ### Next

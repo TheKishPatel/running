@@ -4,7 +4,7 @@
 
 ## 📋 TUE 29 DEC — WEEK 28 DEC – 3 JAN PLANNED. NO BARRY'S (WORKING FROM HOME)
 
-- **Barry's unavailable, not skipped.** Home strength Tue 29 replaces it. Last leg class 15 Dec → 3-week gap by Tue 5 Jan: walking lunges, no squat jumps, <145 avg. Jumping lunges earliest 19 Jan.
+- **Barry's unavailable, not skipped.** Home strength replaces it: **missed Tue 29 (no time) → moved to Fri 1 Jan.** Last leg class 15 Dec → 3-week gap by Tue 5 Jan: walking lunges, no squat jumps, <145 avg. Jumping lunges earliest 19 Jan.
 - **Runs: Wed 30 easy 4 km · Thu 31 threshold 2 / 3 × 1 km @ 4:20 / 1 km · Sun 3 Jan easy 8 km.** ~18.6 km vs 13.02 last week.
 - **Thu HR 165–176, stop at 180.** Result sets Thu 7 Jan (table in `current_week_plan.md`).
 - **Open:** sub-20 date (6 Feb or 6 Mar) by Sun 10 Jan. Body weight owed.

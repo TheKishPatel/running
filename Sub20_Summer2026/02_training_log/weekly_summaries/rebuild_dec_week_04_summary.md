@@ -17,4 +17,4 @@
 5. **Road works for easy runs:** both reads on Victoria Park road. Trail not needed while caps hold.
 
 ## Next week (28 Dec – 3 Jan)
-Threshold returns **Thu 31 Dec: 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km — structured watch workout.** Easy runs HR <140, long run Sun 3 Jan. No Barry's (athlete working from home) → home strength Tue 29; next leg class Tue 5 Jan with walking lunges. Sub-20 date decision by Sun 10 Jan.
+Threshold returns **Thu 31 Dec: 2 km / 3 × 1 km @ 4:20, 90 s jog / 1 km — structured watch workout.** Easy runs HR <140, long run Sun 3 Jan. No Barry's (athlete working from home) → home strength (Tue 29, moved to Fri 1 Jan); next leg class Tue 5 Jan with walking lunges. Sub-20 date decision by Sun 10 Jan.
