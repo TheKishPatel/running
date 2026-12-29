@@ -1,6 +1,6 @@
 # Phase Progress Tracker
 
-*Last updated: 6 Oct 2026*
+*Last updated: 29 Dec 2026*
 
 ---
 
@@ -21,11 +21,32 @@
 | **THE BIG HALF** | — | **Sun 6 Sep 2026 — 🏁 1:39:32, 4:43/km. PB BY 5:06 (prev 1:44:38). Target 1:42 beaten by 2:28; stretch 1:40 by 28 s** | ✅ **Complete** | n/a |
 | **Recovery week** | — | **Mon 7 – Sun 13 Sep** | ✅ **Complete — 0 km.** Race absorbed. Left medial ankle flag opened 9 Sep; all running cancelled | — |
 | **5K sharpening block** | **1–5** | **Mon 14 Sep – Sat 17 Oct** | 📕 **CLOSED 17 Oct. Race run still recovering (km 1–3 4:23 avg @ 179; km 4–5 with kids). Sub-20 not achieved; PB 20:59 stands.** W4 lost to illness episode 6. **🟢 Gate 2 passed 25 Sep — threshold 4:18.** **🏁 Race booked Sat 17 Oct** | ✅ **Ankle gate passed 15 Sep** |
+| **Rebuild after illness** | — | **Mon 30 Nov 2026 – ongoing** | 🟢 **In progress.** Easy-only until 27 Dec; threshold returns Thu 31 Dec | ✅ **Recovery marker 27 Dec** (≤138 @ ~6:00, twice) |
 
-> **Live plan = `current_week_plan.md`** (October block CLOSED 17 Oct — rebuild plan due Mon 19 Oct).
+> **Live plan = `current_week_plan.md`** (October block CLOSED 17 Oct — rebuild after illness in progress).
 > `big_half_block_Sep2026.md` is closed — the 6 Sep half marathon delivered a 5:06 PB (1:39:32).
 > **Targets for October: sub-20:30 and a 5K PB realistic; sub-20:00 a stretch.**
 > **🏁 Race booked 22 Sep: Saturday 17 October, chip-timed, ~10:00 start.** Block extended 4 → 5 weeks; the extra week is quality.
+
+---
+
+## 🟢 Rebuild after illness — from Mon 30 Nov 2026
+
+| Week | Running | Strength / classes | Status |
+|---|---|---|---|
+| 30 Nov – 6 Dec | 3.11 km | 2 Barry's | ⚠️ Trained while symptomatic |
+| 7 – 13 Dec | 5.01 km | — (work travel) | ⚠️ Easy run done as a progression |
+| 14 – 20 Dec | 7.01 km | 2 Barry's | 🟡 Marker not met (143 @ 6:01) |
+| 21 – 27 Dec | 13.02 km | Home strength | ✅ Marker met |
+| **28 Dec – 3 Jan** | **~18.6 km planned** | Home strength (no Barry's, working from home) | ⬜ **Threshold returns Thu 31: 3 × 1 km @ 4:20** |
+
+| Gate | When | Status |
+|---|---|---|
+| Recovery marker: ≤138 @ ~6:00, twice | 24 + 27 Dec | ✅ Passed (24 Dec marginal) |
+| Threshold re-read: reps 2–3 at 4:17–4:23, avg HR ≤172 | Thu 31 Dec | ⬜ |
+| Sub-20 date: 6 Feb or 6 Mar | By Sun 10 Jan | ⬜ Athlete to decide |
+
+**HR cost at ~200 W vs healthy 4 Oct:** +15–18 (30 Nov) → +11 (20 Dec) → +8 (24 Dec) → **+6 (27 Dec).**
 
 ---
 

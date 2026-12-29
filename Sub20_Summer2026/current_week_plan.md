@@ -1,6 +1,74 @@
 # Current Week Plan
 
-*Last updated: 20 Dec 2026 — Christmas week 21–27 Dec: easy-only, recovery reads Wed 23 + Thu 24. Every day labelled RUN / BARRY'S / REST.*
+*Last updated: 29 Dec 2026 — Week 28 Dec – 3 Jan: threshold returns Thu 31 Dec. No Barry's (working from home over the break) → home strength Tue.*
+
+## 🎯 MON 28 DEC – SUN 3 JAN — THRESHOLD RETURNS THU. NO BARRY'S
+
+**Gate every morning: 100% symptom-free.** Sore throat, cough or phlegm → complete rest.
+
+| Day | Type | Session | Target |
+|---|---|---|---|
+| Mon 28 | 😴 **REST** | | |
+| **Tue 29** | 🏋️ **HOME STRENGTH** (replaces Barry's legs) | ~25 min, no landing — spec below | ~6/10 |
+| **Wed 30** | 🏃 **RUN — easy 4 km** | Road or trail | **HR <140.** 6:00–6:15/km, no km faster than 5:55 |
+| **Thu 31** | 🎯 **RUN — THRESHOLD.** 2 km / 3 × 1 km / 1 km, 90 s jog | **Structured watch workout.** Morning, before New Year's Eve | **4:20/km (band 4:17–4:23). HR 165–176** |
+| Fri 1 Jan | 😴 **REST** | | |
+| Sat 2 Jan | 😴 **REST** | | |
+| **Sun 3 Jan** | 🏃 **RUN — easy long 8 km** | Road | **HR <140 km 1–5, <145 km 6–8.** 6:00–6:10/km, no km faster than 5:55 |
+
+**~18.6 km (3 runs) + 1 home strength.** Last week 13.02 km. The long run stays at 8 km because intensity goes up this week;
+it also gives a like-for-like against 27 Dec (6:03 @ 138).
+**No extra run in the free Barry's slot:** +5.6 km and the first threshold since 1 Oct are already two increases.
+
+### 🏋️ Tue 29 — home strength
+
+Same as 22 Dec: band clamshells 3 × 15 each side · single-leg glute bridge 3 × 12 each · split squat 3 × 10 each ·
+step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15.
+- Can't do it today → Wed, after the run. **Not Thu.**
+- Record it on the watch (Traditional Strength), strap on. 22 Dec has no data.
+
+### 🎯 Thu 31 — build it Wed night (Workout → Running → Custom)
+
+| # | Block | Setting | Alert |
+|---|---|---|---|
+| 1 | Warmup | Distance 2 km | None. 6:15 → 5:45/km |
+| 2 | Work | Distance 1 km | Pace 4:17–4:23/km |
+| 3 | Recovery | Time 1:30 | None. Jog |
+| — | Repeat 2 + 3 | × 3 | |
+| 4 | Cooldown | Distance 1 km | None. Easy |
+
+**~6.6 km, ~36 min.** Strap wet, on 2 min before. Stand 2 min after stopping.
+
+- **HR governs, not pace.** HR above 176 → slow until it drops, even if that means 4:30.
+- **Rep 1 no faster than 4:20.** Opening too fast is the known failure mode.
+- **Stop the reps and cool down if:** HR reaches 180, a rep is slower than 4:30, or any chest tightness or unusual breathlessness.
+- **≤5 h sleep → 2 reps, not 3.**
+
+**Expected HR:** healthy reference 4:18 @ 159–169 (1 Oct / 25 Sep). Current cost is +6 bpm at easy power → ~165–175 (estimate).
+
+| Reps 2–3 | Read | Thu 7 Jan |
+|---|---|---|
+| **In band, avg HR ≤172** | 🟢 Threshold largely intact | 4 × 1 km @ 4:20 |
+| **In band, avg HR 173–176** | 🟡 There, but costly | Repeat 3 × 1 km @ 4:20 |
+| **Slower than 4:23, avg HR >176, or stopped** | 🔴 Not there yet | 3 × 1 km @ 4:30 |
+
+### 🏃 Sun 3 — pace creep is the thing to fix
+
+27 Dec: km 6–7 at 5:46 / 5:43, HR peak 150–153. Set a **pace alert at 5:55**. Any km faster than 5:50, or the HR cap missed → Sun 10 Jan on trail.
+
+### 🍽️ Fuel and New Year
+
+- **Protein 122 g/day.** Carbs 338–405 g Tue, Wed, Thu, Sun; 270–338 g Mon, Fri, Sat.
+- **Alcohol max 2 drinks.** 4+ on Thu night compromises 2–3 days, which includes Sunday: then Sun = 5 km, HR <140.
+
+### Next
+
+- **Tue 5 Jan: Barry's legs, if back in the office.** 3-week gap since 15 Dec → **walking lunges, no squat jumps, <145 avg, Z4 <2 min.**
+  Walking lunges again 12 Jan; jumping lunges earliest 19 Jan. Barry's still not possible → home strength again.
+- **By Sun 10 Jan: sub-20 date, 6 Feb or 6 Mar.** Decided on the 31 Dec and 7 Jan threshold data.
+- **Send:** Thu segments screenshot (Apple Fitness). Owed: body weight.
+
+---
 
 ## 🎄 MON 21 – SUN 27 DEC — EASY-ONLY. TWO RECOVERY READS WED + THU
 
