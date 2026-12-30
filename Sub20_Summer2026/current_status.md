@@ -1,12 +1,27 @@
 # Current Status
 
-*Last updated: 29 Dec 2026 (🟢 Week 28 Dec – 3 Jan planned. Threshold returns Thu 31 Dec. No Barry's this week.)*
+*Last updated: 30 Dec 2026 (🟡 Strap probably not feeding the watch since at least 17 Sep. Threshold Thu 31 Dec stays, HR rules changed.)*
+
+## 🟡 WED 30 DEC — EASY 4.01 km @ 6:06. HR SOURCE PROBLEM FOUND (ATHLETE'S CALL)
+
+**km 6:17 / 5:57 / 6:07 / 6:04 @ n/a / n/a / 133 / 136, 195 W avg.** Valid HR 134, max 140. HR frozen at 146 for ~8 min, then 139 for ~2 min → first 2 km dropped. Pace on target.
+
+- **The strap probably has not fed the watch since at least 17 Sep.** Every run checked from then matches the known wrist-only run (29 Aug), not the strap runs (6 Aug, 30 Aug, 6 Sep). Athlete had it connected to the **phone**; the **watch** records. Detail and fix: `data_capture_protocol.md`.
+- **Not confirmed.** Needs the source shown in Apple Health.
+- **The "dry strap" explanation for the frozen starts (Nov–Dec) was probably wrong.** Likely the wrist sensor failing to lock.
+
+**What it changes, if confirmed:**
+- **Threshold HR on 25 Sep (169) and 1 Oct (159): unreliable.** Pace and power stand (4:18, ~276 W). "−10 bpm at the same pace" is withdrawn.
+- **Recovery marker: stands, lower confidence.** 4 Oct (132) and Dec were both wrist, so it is like-for-like, but the "+6 bpm" is inside wrist error.
+- **Thu 31 Dec:** goes ahead. No confirmed strap → governed by pace, power and effort, not HR.
+
+---
 
 ## 📋 TUE 29 DEC — WEEK 28 DEC – 3 JAN PLANNED. NO BARRY'S (WORKING FROM HOME)
 
 - **Barry's unavailable, not skipped.** Home strength replaces it: **missed Tue 29 (no time) → moved to Fri 1 Jan.** Last leg class 15 Dec → 3-week gap by Tue 5 Jan: walking lunges, no squat jumps, <145 avg. Jumping lunges earliest 19 Jan.
 - **Runs: Wed 30 easy 4 km · Thu 31 threshold 2 / 3 × 1 km @ 4:20 / 1 km · Sun 3 Jan easy 8 km.** ~18.6 km vs 13.02 last week.
-- **Thu HR 165–176, stop at 180.** Result sets Thu 7 Jan (table in `current_week_plan.md`).
+- **Thu HR 165–176, stop at 180 (only with the strap confirmed on the watch).** Result sets Thu 7 Jan (table in `current_week_plan.md`).
 - **Open:** sub-20 date (6 Feb or 6 Mar) by Sun 10 Jan. Body weight owed.
 
 ---

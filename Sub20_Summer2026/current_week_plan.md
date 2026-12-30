@@ -1,6 +1,6 @@
 # Current Week Plan
 
-*Last updated: 29 Dec 2026 — Week 28 Dec – 3 Jan: threshold returns Thu 31 Dec. No Barry's (working from home over the break) → home strength, moved Tue 29 → Fri 1 Jan (no time Tue).*
+*Last updated: 30 Dec 2026 (Wed run done; strap likely not feeding the watch, Thu HR rules changed) — Week 28 Dec – 3 Jan: threshold returns Thu 31 Dec. No Barry's (working from home over the break) → home strength, moved Tue 29 → Fri 1 Jan (no time Tue).*
 
 ## 🎯 MON 28 DEC – SUN 3 JAN — THRESHOLD RETURNS THU. NO BARRY'S
 
@@ -10,8 +10,8 @@
 |---|---|---|---|
 | Mon 28 | 😴 **REST** | | |
 | Tue 29 | ❌ **MISSED** (no time) | was: home strength → moved to Fri 1 Jan | |
-| **Wed 30** | 🏃 **RUN — easy 4 km** | Road or trail | **HR <140.** 6:00–6:15/km, no km faster than 5:55 |
-| **Thu 31** | 🎯 **RUN — THRESHOLD.** 2 km / 3 × 1 km / 1 km, 90 s jog | **Structured watch workout.** Morning, before New Year's Eve | **4:20/km (band 4:17–4:23). HR 165–176** |
+| **Wed 30** | ✅ 🏃 **RUN — 4.01 km @ 6:06** | km 6:17 / 5:57 / 6:07 / 6:04 | Km 3–4 HR 134, max 140 (likely wrist). First 2 km HR frozen, dropped |
+| **Thu 31** | 🎯 **RUN — THRESHOLD.** 2 km / 3 × 1 km / 1 km, 90 s jog | **Structured watch workout.** Morning, before New Year's Eve | **4:20/km (band 4:17–4:23). HR 165–176 only if the strap is confirmed on the watch** |
 | **Fri 1 Jan** | 🏋️ **HOME STRENGTH** (replaces Barry's legs; moved from Tue) | ~25 min, no landing — spec below | ~6/10. Not a run day |
 | Sat 2 Jan | 😴 **REST** | | |
 | **Sun 3 Jan** | 🏃 **RUN — easy long 8 km** | Road | **HR <140 km 1–5, <145 km 6–8.** 6:00–6:10/km, no km faster than 5:55 |
@@ -40,12 +40,16 @@ step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15.
 
 **~6.6 km, ~36 min.** Strap wet, on 2 min before. Stand 2 min after stopping.
 
-- **HR governs, not pace.** HR above 176 → slow until it drops, even if that means 4:30.
+- **⚠️ First: is the strap feeding the watch?** Since at least 17 Sep it probably has not been (`data_capture_protocol.md`). Pair it to the **watch** and do the 2-min test tonight.
+- **Strap not confirmed → HR is not a usable ceiling** (29 Aug: wrist read ~25 bpm low at 4:26/km). Then: **4:20–4:25/km, power ≤280 W, effort ≤8/10 (a short phrase, not a sentence).** A rep above 8/10 is the last rep. A high wrist reading still counts: 180 = stop.
+- **Strap confirmed: HR governs, not pace.** HR above 176 → slow until it drops, even if that means 4:30.
 - **Rep 1 no faster than 4:20.** Opening too fast is the known failure mode.
 - **Stop the reps and cool down if:** HR reaches 180, a rep is slower than 4:30, or any chest tightness or unusual breathlessness.
 - **≤5 h sleep → 2 reps, not 3.**
 
-**Expected HR:** healthy reference 4:18 @ 159–169 (1 Oct / 25 Sep). Current cost is +6 bpm at easy power → ~165–175 (estimate).
+**Expected HR:** unknown on a strap. The 4:18 @ 159–169 references (1 Oct / 25 Sep) were probably wrist HR. Last strap threshold: 6 Aug, 4:23 @ 169.
+
+**Table applies only with strap HR. Without it: reps in band at ≤8/10 → repeat 3 × 1 km @ 4:20 with the strap on 7 Jan; otherwise 3 × 1 km @ 4:30.**
 
 | Reps 2–3 | Read | Thu 7 Jan |
 |---|---|---|

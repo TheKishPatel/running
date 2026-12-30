@@ -95,6 +95,24 @@ occasions.** Screenshots have failed to upload more than once.
 - **Thu 6 Aug 2026 threshold** — prescribed with a 1.5 km warm-up. Corrected to 2 km before
   the session. Any data captured under the original prescription is degraded by one split.
 
+## Is the strap feeding the watch? (added 30 Dec 2026)
+
+**The strap must be paired to the Apple Watch, not only to the phone.** The watch records the workout. A strap connected to
+the phone or the Wahoo app shows live HR there while the watch records from the wrist.
+
+**Evidence, from the per-second Strava HR (Strava does not name the sensor, so this is inference):**
+
+| Pattern | Runs |
+|---|---|
+| **Strap:** changes every 1–3 s in 1 bpm steps, no frozen start | 6 Aug, 30 Aug, 6 Sep (with some switching between two sources mid-race) |
+| **Wrist:** holds each value ~5–15 s, frozen for minutes at the start | **29 Aug (known wrist-only)**, 17 + 25 Sep, 1 + 4 Oct, 6 + 30 Nov, 13 + 24 + 27 + 30 Dec |
+
+Not checked: 14, 20 Sep, 13 + 17 Oct, 20 Dec, all Barry's classes.
+
+**Pair it:** strap on and wet → close the Wahoo app on the phone → **Watch: Settings → Bluetooth → Health Devices → select the strap → "Connected".**
+**Test:** 2-min workout on the watch, then iPhone Health → Heart Rate → Show All Data → open the newest sample and read the source.
+**After each run:** a frozen start or 5–15 s steps = wrist → no HR verdict.
+
 ## Post-workout HR and cool-downs (added 13 Dec 2026)
 
 - **Cool-down goes inside the recorded workout**, as whole kilometres (1 km, not "a few hundred metres").
