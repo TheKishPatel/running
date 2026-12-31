@@ -14,6 +14,7 @@ Steps:
 4. Write the new plan to `Sub20_Summer2026/current_week_plan.md` with precise targets — exact pace and HR range per session (Thu / Sun / Tue Barry's).
 5. Archive the prior week's summary into `Sub20_Summer2026/02_training_log/weekly_summaries/`.
 6. Update `Sub20_Summer2026/phase_progress.md`.
-7. Commit and push.
+7. Build a `.workout` file for every run with `Sub20_Summer2026/workouts/make_workout.py` (rules in CLAUDE.md) and send the files.
+8. Commit and push.
 
-Output the week's sessions with targets. Concise.
+Output the week's sessions with targets and each workout's exact name. Concise.

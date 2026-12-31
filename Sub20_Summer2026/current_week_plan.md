@@ -28,11 +28,11 @@ step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15.
 - Can't do Fri → Sat 2 Jan. Don't drop it: no leg strength since 22 Dec, no leg class since 15 Dec.
 - Record it on the watch (Traditional Strength), strap on. 22 Dec has no data.
 
-### 🎯 Thu 31 — build it Wed night (Workout → Running → Custom)
+### 🎯 Thu 31 — workout file: `workouts/2026-12-31_thu_3x1km_4m20.workout`, shows as **Thu 31 Dec · 3x1km @ 4:20**
 
 | # | Block | Setting | Alert |
 |---|---|---|---|
-| 1 | Warmup | Distance 2 km | None. 6:15 → 5:45/km |
+| 1 | Warmup | Distance 2 km | Pace 5:45–6:15/km |
 | 2 | Work | Distance 1 km | Pace 4:17–4:23/km |
 | 3 | Recovery | Time 1:30 | None. Jog |
 | — | Repeat 2 + 3 | × 3 | |
@@ -59,7 +59,7 @@ step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15.
 
 ### 🏃 Sun 3 — pace creep is the thing to fix
 
-27 Dec: km 6–7 at 5:46 / 5:43, HR peak 150–153. Set a **pace alert at 5:55**. Any km faster than 5:50, or the HR cap missed → Sun 10 Jan on trail.
+27 Dec: km 6–7 at 5:46 / 5:43, HR peak 150–153. Workout file: `workouts/2027-01-03_sun_long_easy_8km.workout`, shows as **Sun 3 Jan · Long easy 8km**, pace alert 5:55–6:30, HR caps in the step labels. Any km faster than 5:50, or the HR cap missed → Sun 10 Jan on trail.
 
 ### 🍽️ Fuel and New Year
 

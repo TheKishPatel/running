@@ -59,6 +59,10 @@ Session prescription — data capture:
 - Prescribe main sets in whole kilometres so the auto-splits line up with the work.
 - For any session with reps shorter than 1 km (400s, 800s, strides), auto-splits cannot work — prescribe it as a **structured watch workout** and say so in the plan.
 - Full protocol: `Sub20_Summer2026/data_capture_protocol.md`. Read it before writing any quality session into a plan.
+- **Every planned run gets a `.workout` file** (athlete's request, 31 Dec 2026). Build it with `Sub20_Summer2026/workouts/make_workout.py` and send it with the plan or whenever the athlete asks about that run. He opens it on the iPhone and it syncs to the Watch.
+  - **Unique name, always:** the script names each one `Thu 31 Dec · 3x1km @ 4:20` (day, date, session). State that exact name when sending it.
+  - Run `--selftest` first. If a session changes, rebuild the file with `--force`, resend it, and tell him to delete the old one.
+  - The file must match the plan: distances, pace band, recovery. Put the HR cap in the step label.
 
 ## Athlete data
 

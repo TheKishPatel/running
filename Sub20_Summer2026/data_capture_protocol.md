@@ -68,6 +68,11 @@ because it depends on remembering.
 
 ---
 
+**From 31 Dec 2026: use the `.workout` file sent with the plan** (`workouts/`), not a hand-built workout. Check that the name
+on the watch matches the day and date before starting. Hand-building is the fallback.
+
+---
+
 ## What to send after every session
 
 Two screenshots, which is already the working pattern:
