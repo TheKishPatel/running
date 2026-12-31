@@ -59,7 +59,7 @@ step-ups 3 × 12 each · walking lunges 3 × 10 each · calf raises 3 × 15.
 
 ### 🏃 Sun 3 — pace creep is the thing to fix
 
-27 Dec: km 6–7 at 5:46 / 5:43, HR peak 150–153. Workout file: `workouts/2027-01-03_sun_long_easy_8km.workout`, shows as **Sun 3 Jan · Long easy 8km**, pace alert 5:55–6:30, HR caps in the step labels. Any km faster than 5:50, or the HR cap missed → Sun 10 Jan on trail.
+27 Dec: km 6–7 at 5:46 / 5:43, HR peak 150–153. Workout file: `workouts/2027-01-03_sun_long_easy_8km_hr.workout`, shows as **Sun 3 Jan · Long easy 8km HR**, HR alert at 140 (km 1–5) and 145 (km 6–8). Pace is checked by eye: no km faster than 5:55. Any km faster than 5:50, or the HR cap missed → Sun 10 Jan on trail.
 
 ### 🍽️ Fuel and New Year
 

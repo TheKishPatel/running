@@ -62,7 +62,7 @@ Session prescription — data capture:
 - **Every planned run gets a `.workout` file** (athlete's request, 31 Dec 2026). Build it with `Sub20_Summer2026/workouts/make_workout.py` and send it with the plan or whenever the athlete asks about that run. He opens it on the iPhone and it syncs to the Watch.
   - **Unique name, always:** the script names each one `Thu 31 Dec · 3x1km @ 4:20` (day, date, session). State that exact name when sending it.
   - Run `--selftest` first. If a session changes, rebuild the file with `--force`, resend it, and tell him to delete the old one.
-  - The file must match the plan: distances, pace band, recovery. Put the HR cap in the step label.
+  - The file must match the plan: distances, pace band, recovery. One alert per step: **easy and long runs get an HR alert** (`hr=90-140`, low floor so it only fires at the cap); **threshold reps get a pace alert**, HR cap in the step label (HR lags too much on 1 km reps).
 
 ## Athlete data
 
